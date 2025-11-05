@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-image: url(./Mobilebackground.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.card {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+.phone {
+  display: none;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  background-color: #c4c4c4;
+  border-radius: 3px;
+  border: none;
+  height: 30px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+input:focus {
+  border: 1px;
+  outline: none;
+}
+
+.horizontal {
+  display: flex;
+  gap: 25px;
+  width: 100%;
+}
+
+.horizontal2 {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+h1 {
+  color: aliceblue;
+  font-family: "Roboto" ;
+ 
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+  margin-top: 0;
+  font-size: 27px;
+
+
+
+}
+
+p {
+  color:#C8C8C8 ;
+font-size: 13px;
+font-weight: 700;
+font-family: "Roboto";
+letter-spacing: 2px;
+}
+
+label {
+  color: aliceblue;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+@media (min-width: 768px) {
+  body {
+    background-image: url(./DekstopBacjground.png);
+    justify-content: space-around;
+  }
+
+  .card {
+    width: 512px;
+    height: 620px;
+    background-color: rgb(6, 6, 6, 0.35);
+    border-radius: 11px;
+    padding: 23px 32px 32px ;
+  }
+
+  .phone {
+    display: block;
+  }
+
+
+.birthday {
+  color: aliceblue;
+  font-size: 19px;
+}
+
+.policy {
+  font-size: 13px;
+  color: aliceblue;
+  text-align: center;
+  margin-top: 46px;
+  margin-bottom: 46px;
+  margin: 46px  0  46px  0;
+
+}
+
+
+button {
+  width: 162px;
+  height: 46px;
+  background-color: #2A8CFF;
+  color: aliceblue;
+  border: 25px;
+  border: none;
+
+
+
+}
+
+button:hover {
+  background-color: #4eff2a;
+  color: black;
+  width: 200px;
+}
+
+.help {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+}
